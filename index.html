@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shlok Shukla | Creative Designer Portfolio">
+  <title>SHLOK SHUKLA | My Website</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;background:#f5f5f5;color:#222;font-family:Arial,sans-serif}
+    a{text-decoration:none;color:inherit}
+    header{width:100%;text-align:center;font-size:40px;padding:20px;background:#050358;color:#FEF3E2;font-weight:bold;letter-spacing:1px}
+    .profile-header{width:min(1100px,95%);margin:25px auto;display:flex;align-items:center;gap:25px}
+    #profile{width:170px;height:170px;flex-shrink:0}
+    #profile img{width:100%;height:100%;object-fit:cover;border-radius:50%;box-shadow:3px 3px 12px rgba(0,0,0,.25);border:5px solid #fff}
+    #banner{flex:1;min-height:260px;border-radius:16px;overflow:hidden;position:relative;background:linear-gradient(135deg,#0b0d73 0%,#1d66d2 45%,#62a8ff 100%);box-shadow:0 10px 25px rgba(0,0,0,.12);display:flex;align-items:flex-end}
+    .banner-content{padding:28px;color:white;max-width:520px}
+    .banner-content h1{margin:0 0 8px;font-size:42px;letter-spacing:1px}
+    .banner-content p{margin:0;font-size:18px;line-height:1.6;color:#eef4ff}
+    .banner-badge{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:30px;font-size:13px;margin-bottom:12px;backdrop-filter:blur(5px)}
+    nav{width:min(1100px,95%);margin:20px auto;background:#dedede;box-shadow:2px 2px 8px #aaa;border-radius:10px;overflow:hidden}
+    nav ul{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;list-style:none;padding:0;margin:0}
+    nav ul li{flex:1 1 180px;text-align:center;padding:18px 12px;background:#dedede;transition:.3s}
+    nav ul li:hover{background:#050358}
+    nav ul li a{display:block;color:#111;font-size:16px;font-weight:bold}
+    nav ul li:hover a{color:white}
+    main{padding:20px}
+    section{max-width:900px;margin:auto}
+    h2{text-align:center;font-size:28px;color:#050358;margin-bottom:10px}
+    hr{border:none;height:4px;background:#050358;margin-bottom:25px}
+    .textstyle{background:white;text-align:justify;font-size:16px;line-height:1.8;color:#555;padding:30px;margin:20px auto;border-radius:15px;box-shadow:4px 4px 12px #ddd}
+    .name{color:#050358;font-size:30px;font-weight:bold;margin:0 0 10px;text-transform:uppercase;letter-spacing:1px}
+    .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+    .work-card{background:#fff;border-radius:14px;padding:22px;box-shadow:0 5px 18px rgba(0,0,0,.08);border:1px solid #ececec}
+    .work-card h3{margin:0 0 12px;color:#050358}
+    .work-card p{margin:0;color:#666;line-height:1.6}
+    .cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:25px}
+    .btn{display:inline-block;background:#050358;color:#fff;padding:12px 22px;border-radius:8px;font-weight:bold}
+    .btn.secondary{background:#e9edf9;color:#050358}
+    footer{background:#050358;color:#FEF3E2;text-align:center;padding:20px;margin-top:40px}
+    @media screen and (max-width:768px){
+      header{font-size:32px}
+      .profile-header{gap:15px}
+      #profile{width:130px;height:130px}
+      #banner{min-height:220px}
+      .banner-content h1{font-size:34px}
+      .work-grid{grid-template-columns:1fr 1fr}
+    }
+    @media screen and (max-width:480px){
+      header{font-size:27px;padding:18px}
+      .profile-header{flex-direction:column}
+      #profile{width:130px;height:130px}
+      #banner{width:100%;min-height:180px}
+      .banner-content{padding:20px}
+      .banner-content h1{font-size:28px}
+      .banner-content p{font-size:15px}
+      nav ul li{flex:1 1 40%;padding:14px 5px}
+      nav ul li a{font-size:14px}
+      main{padding:10px}
+      h2{font-size:24px}
+      .textstyle{padding:20px;font-size:14px}
+      .work-grid{grid-template-columns:1fr}
+    }
+  </style>
+<style>html{color-scheme:dark}body{background:#0b0b0d!important;color:#f4f4f5!important}header,footer{background:#111113!important;color:#fff!important;border-color:#333!important}h1,h2,h3,.name{color:#fff!important}hr{background:#777!important}a{color:#f5f5f5!important}a:focus-visible{outline:2px solid #fff;outline-offset:3px}#banner{background:linear-gradient(125deg,#161618,#38383e 65%,#101012)!important}#profile img{border-color:#555!important}.textstyle,.work-card,.card,.topnav a,nav,nav ul li{background:#19191d!important;color:#eee!important;border-color:#34343b!important;box-shadow:none!important}.textstyle p,.work-card p,.card p,.intro p,p.lead{color:#bdbdc5!important}nav ul li:hover,.topnav a:hover{background:#35353b!important}.btn{background:#f4f4f5!important;color:#111!important}.btn.secondary{background:#29292e!important;color:#fff!important}nav{box-shadow:none!important;border:1px solid #34343b}nav ul li a{color:#eee!important}</style>
+</head>
+<body>
+  <header>Portfolio</header>
+
+  <div class="profile-header">
+    <div id="profile">
+      <img src="profile.jpg" alt="Shlok Shukla Profile Photo">
+    </div>
+
+    <div id="banner">
+      <div class="banner-content">
+        <span class="banner-badge">Creative Designer</span>
+        <h1>Shlok Shukla</h1>
+        <p>Graphic Design • UI/UX Design • Web Design</p>
+      </div>
+    </div>
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="work.html">My Work</a></li>
+      <li><a href="practice.html">Practice</a></li>
+      <li><a href="https://www.behance.net/shlokshukla" target="_blank" rel="noopener noreferrer">Behance</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h2>About Me</h2>
+      <hr>
+
+      <div class="textstyle">
+        <p class="name">Shlok Shukla</p>
+        <p><b><i>Creative Designer</i></b></p>
+
+        <p>
+          Hey, I'm a creative designer passionate about turning ideas into meaningful visual experiences.
+          I specialize in <b>Graphic Design, UI/UX Design, and Web Design</b>, combining creativity with
+          clean, user-friendly design.
+        </p>
+
+        <p>
+          I'm continuously learning and exploring new design trends, tools, and techniques to improve my skills
+          and bring ideas to life. I enjoy creating impactful visuals, designing intuitive interfaces, and building
+          digital experiences that look great and work smoothly.
+        </p>
+
+        <p>
+          <b>My Goal:</b> To create designs that are visually appealing, useful, memorable, and meaningful.
+        </p>
+      </div>
+    </section>
+
+    <section id="work-preview">
+      <h2>My Work</h2>
+      <hr>
+      <div class="work-grid">
+        <div class="work-card">
+          <h3>Graphic Design</h3>
+          <p>Posters, social media creatives, banners, brochures and visual storytelling projects.</p>
+        </div>
+        <div class="work-card">
+          <h3>UI/UX Design</h3>
+          <p>Clean user interface ideas, wireframes and user-friendly design concepts for digital products.</p>
+        </div>
+        <div class="work-card">
+          <h3>Web Design</h3>
+          <p>Responsive website layouts with HTML, CSS and practice-based frontend design work.</p>
+        </div>
+      </div>
+      <div class="cta-row">
+        <a class="btn" href="work.html">View My Work</a>
+        <a class="btn secondary" href="practice.html">Open Practice Pages</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Shlok Shukla | My Personal Website</p>
+  </footer>
+</body>
+</html>
